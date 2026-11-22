@@ -1,0 +1,4 @@
+floor_pct,selected_k,silhouette,smallest_group_n,smallest_group_share,notes
+2%,5,0.7691031462705236,44,0.028460543337645538,Selected k=5
+5%,4,0.7482926611747323,88,0.056921086675291076,Selected k=4 (baseline)
+10%,2,0.6402220471187694,678,0.4385510996119017,Selected k=2

@@ -1,0 +1,74 @@
+[
+  {
+    "check_id": "Phase 0",
+    "name": "Pipeline and Data Reproduction",
+    "tested_claim": "The published analysis reproduces exactly from raw Stata microdata",
+    "key_metric": "Exact reproduction: N=1,546, candidate silhouettes (0.6402, 0.6358, 0.7483, 0.7691), sizes (623, 245, 590, 88), published ARI 0.6198",
+    "verdict": "supports",
+    "rationale": "All reported counts, clustering silhouettes, group sizes, and stability metrics match the original outputs and raw data bitwise."
+  },
+  {
+    "check_id": "Phase 1a",
+    "name": "Alternative Clustering Algorithms (PAM & Complete Linkage)",
+    "tested_claim": "Average linkage Hamming clustering uniquely identifies four natural employment pathways",
+    "key_metric": "PAM k=4 silhouette = 0.8583 (min share 15.85%), ARI vs original = 0.7856; Complete linkage selects k=3 (sil 0.6693, ARI 0.4287)",
+    "verdict": "weakens",
+    "rationale": "PAM achieves a substantially higher silhouette at k=4 (0.8583 vs 0.7483) and produces a cleaner 4-group cut; average linkage is not uniquely optimal."
+  },
+  {
+    "check_id": "Phase 1b",
+    "name": "Subsample Stability and Projection Schemes",
+    "tested_claim": "The 4-pathway solution is stable under subsampling",
+    "key_metric": "Direct ARI is 1.0000 at 100%, 0.6170 at 80%, 0.4658 at 95%; exact full partition reproduced in 0/100 refits at 80%-98%; medoid projection caps at 0.6101 at 100% due to tied sequence (0,1,0), whereas mean-distance projection achieves 1.0000 at 100% and 0.6412 at 80%",
+    "verdict": "weakens",
+    "rationale": "Direct refit stability is non-monotone and knife-edge sensitive on discrete sequences, while the published 0.6198 metric reflects the medoid projection scheme rather than pure cluster stability."
+  },
+  {
+    "check_id": "Phase 1c",
+    "name": "Minimum Group Size Floor Sensitivity",
+    "tested_claim": "Four groups is the natural cluster count for post-training trajectories",
+    "key_metric": "Floor 2% selects k=5 (sil 0.7691); floor 5% selects k=4 (sil 0.7483); floor 10% selects k=2 (sil 0.6402); floor is a design choice",
+    "verdict": "weakens",
+    "rationale": "The selected number of clusters depends directly on the arbitrary 5% size floor rather than an intrinsic data-driven gap in the silhouette curve."
+  },
+  {
+    "check_id": "Phase 1d",
+    "name": "Point 3 Administrative Weight Sensitivity",
+    "tested_claim": "The four pathways are robust to the weighting of the administrative formal outcome",
+    "key_metric": "Weight 0.0 yields k=4 (sil 1.0000, ARI 0.7254); weight 0.5 yields k=5 (sil 0.8869, ARI 0.9322); weight 2.0 yields k=2 (sil 0.7736, ARI 0.3842)",
+    "verdict": "inconclusive",
+    "rationale": "Moderate weights near 1.0 preserve cluster alignment, but heavier or zero weighting shifts cluster count and membership, reflecting the hybrid nature of the sequence."
+  },
+  {
+    "check_id": "Phase 2a",
+    "name": "Exhaustive Partition Search and Trivial k=8",
+    "tested_claim": "The average linkage cut is the best 4-group grouping of sequences",
+    "key_metric": "Trivial k=8 has silhouette 1.0000; average linkage ranks 48th of 557 eligible 4-group partitions (best eligible sil is 0.8583)",
+    "verdict": "weakens",
+    "rationale": "Silhouette mechanically increases to 1.0000 as pure sequences are isolated; average linkage does not find the highest-silhouette 4-group partition."
+  },
+  {
+    "check_id": "Phase 2b",
+    "name": "Null References (Independent Bernoulli and Joint Survey Pairs)",
+    "tested_claim": "Observed clustering silhouette reflects genuine sequential association beyond baseline/follow-up dependence",
+    "key_metric": "Under independent Bernoulli (Null 1), observed 0.7483 falls at 96.3rd percentile (p = 0.0370); under joint survey pairs (Null 2), observed falls at 93.5th percentile (p = 0.0651, null mean 0.6787)",
+    "verdict": "inconclusive",
+    "rationale": "Results depend on the null hypothesis specification: silhouette exceeds pure independent marginal noise, but does not clearly separate from a null preserving survey baseline/follow-up correlation."
+  },
+  {
+    "check_id": "Phase 3 (Headline)",
+    "name": "Independent Training Outcomes (Completion and Certification)",
+    "tested_claim": "Pathways provide predictive separation on post-skilling training outcomes outside the sequence",
+    "key_metric": "Course completion: eta2 = 0.0062 (rank 72/557); Certificate receipt: eta2 = 0.0054 (rank 94/557); retained shares of 8-sequence eta2 (~65%) are not estimable with useful precision (CIs 19%-90%); both near zero (< 1%)",
+    "verdict": "weakens",
+    "rationale": "Pathways explain near zero (< 1%) variance in independent training completion and certification, with retained variance shares that cannot be estimated with useful precision."
+  },
+  {
+    "check_id": "Phase 3 (Overlaps)",
+    "name": "Administrative Employment Outcomes (Overlapping with Sequence)",
+    "tested_claim": "Pathways strongly differentiate administrative formal employment trajectories",
+    "key_metric": "Formal by Jan 2012: eta2 = 0.1934 (retains 85.6%, rank 137/557); Ever formal post-course: eta2 = 0.2018 (retains 88.5%, rank 163/557); First job left: eta2 = 0.1015 (retains 97.2%, rank 13/557)",
+    "verdict": "inconclusive",
+    "rationale": "Substantial variance is retained (86% to 97%), but these administrative measures overlap directly in definition and timing with Point 3 (Aug 2013 formal job)."
+  }
+]

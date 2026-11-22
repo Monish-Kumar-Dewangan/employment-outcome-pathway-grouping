@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "raw_rows": 5902,
+  "raw_cols": 1535,
+  "clustered_attendees": 1546,
+  "candidate_silhouettes": {
+    "2": 0.6402220471187694,
+    "3": 0.6358308589289317,
+    "4": 0.7482926611747323,
+    "5": 0.7691031462705236
+  },
+  "candidate_min_sizes": {
+    "2": 678,
+    "3": 88,
+    "4": 88,
+    "5": 44
+  },
+  "pathway_sizes": [
+    623,
+    245,
+    590,
+    88
+  ],
+  "stability_ari_mean": 0.6197633268606869,
+  "stability_ari_sd": 0.08037272404068324,
+  "stability_ari_min": 0.5326072642102877,
+  "attrition_bounds_pct": [
+    41.8,
+    46.5
+  ],
+  "raw_sha256": "1bb32513435d605f48c90dca4264b678b082814dc7ad2106ecb4a144b84e96fc",
+  "pipeline_sha256": "02cedbca49e8a75ac68151d39f7ebb748880d43bcaa81a7e32544db5946a465e"
+}

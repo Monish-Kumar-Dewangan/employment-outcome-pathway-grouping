@@ -1,0 +1,72 @@
+{
+  "raw_data_path": "data\\raw\\TurkeyPublicUseData.dta",
+  "total_variables_in_raw": 1535,
+  "clustered_sample_size": 1546,
+  "candidate_administrative_snapshots": [
+    {
+      "variable": "MIS_demploy_may",
+      "label": "Employed: SSI",
+      "non_null_in_clustered_sample": 1546,
+      "total_clustered": 1546,
+      "mean_in_clustered_sample": 0.28654592496765846
+    },
+    {
+      "variable": "MIS_demploy_feb",
+      "label": "",
+      "non_null_in_clustered_sample": 1546,
+      "total_clustered": 1546,
+      "mean_in_clustered_sample": 0.3292367399741268
+    },
+    {
+      "variable": "employjan12",
+      "label": "Ever employed in formal job by follow-up survey",
+      "non_null_in_clustered_sample": 1546,
+      "total_clustered": 1546,
+      "mean_in_clustered_sample": 0.45278137128072443
+    },
+    {
+      "variable": "lostjobjan1",
+      "label": "Lost first formal job by follow-up survey",
+      "non_null_in_clustered_sample": 1546,
+      "total_clustered": 1546,
+      "mean_in_clustered_sample": 0.2690815006468305
+    },
+    {
+      "variable": "infformaljob",
+      "label": "Still in first formal job at time of jan 2012 survey",
+      "non_null_in_clustered_sample": 1546,
+      "total_clustered": 1546,
+      "mean_in_clustered_sample": 0.18369987063389392
+    },
+    {
+      "variable": "formallyemployedAug2013",
+      "label": "Formally employed in August 2013 according to Social Security",
+      "non_null_in_clustered_sample": 1546,
+      "total_clustered": 1546,
+      "mean_in_clustered_sample": 0.43790426908150065
+    },
+    {
+      "variable": "formallyemployedin2013",
+      "label": "Formally employed in first 8 months of 2013 according to Social Security",
+      "non_null_in_clustered_sample": 1546,
+      "total_clustered": 1546,
+      "mean_in_clustered_sample": 0.5640362225097024
+    },
+    {
+      "variable": "everemployed",
+      "label": "Ever employed in a formal job post-course",
+      "non_null_in_clustered_sample": 1546,
+      "total_clustered": 1546,
+      "mean_in_clustered_sample": 0.6675291073738681
+    },
+    {
+      "variable": "everlostjob",
+      "label": "Lost first formal job nov 2013",
+      "non_null_in_clustered_sample": 1546,
+      "total_clustered": 1546,
+      "mean_in_clustered_sample": 0.5109961190168176
+    }
+  ],
+  "monthly_panel_indicator_exists": false,
+  "assessment": "No continuous monthly panel or sequence of dated monthly formal employment indicators exists in TurkeyPublicUseData.dta. The raw file contains several discrete administrative snapshots (e.g. MIS_demploy_feb, MIS_demploy_may, employjan12, formallyemployedin2013, formallyemployedAug2013), but not a monthly time series for individuals."
+}

@@ -1,0 +1,11 @@
+{
+  "trivial_8group_silhouette": 1.0,
+  "total_4group_partitions": 1701,
+  "eligible_5pct_partitions": 557,
+  "best_possible_silhouette": 0.8582982899367583,
+  "best_eligible_silhouette": 0.8582982899367583,
+  "original_silhouette": 0.7483,
+  "original_rank_all": 48,
+  "original_rank_eligible": 48,
+  "average_linkage_found_best": false
+}

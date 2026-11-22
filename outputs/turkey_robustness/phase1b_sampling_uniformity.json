@@ -1,0 +1,12 @@
+{
+  "n_rows": 1546,
+  "n_draws": 100,
+  "subsample_fraction": 0.9,
+  "subsample_size": 1391,
+  "mean_inclusion": 89.97412677878395,
+  "expected_inclusion": 90.0,
+  "min_inclusion": 79,
+  "max_inclusion": 99,
+  "sd_inclusion": 2.979212236090403,
+  "is_uniform": true
+}

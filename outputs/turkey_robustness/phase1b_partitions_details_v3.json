@@ -1,0 +1,358 @@
+{
+  "60%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 32,
+      "share": 0.32,
+      "is_full_sample_partition": true
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 12,
+      "share": 0.12,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 11,
+      "share": 0.11,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 10,
+      "share": 0.1,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 10,
+      "share": 0.1,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 7,
+      "share": 0.07,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 5,
+      "share": 0.05,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 5,
+      "share": 0.05,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 4,
+      "share": 0.04,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 2,
+      "share": 0.02,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 1,
+      "share": 0.01,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 1,
+      "share": 0.01,
+      "is_full_sample_partition": false
+    }
+  ],
+  "70%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 47,
+      "share": 0.47,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 23,
+      "share": 0.23,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 22,
+      "share": 0.22,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 4,
+      "share": 0.04,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 3,
+      "share": 0.03,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 1,
+      "share": 0.01,
+      "is_full_sample_partition": true
+    }
+  ],
+  "80%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 46,
+      "share": 0.46,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 38,
+      "share": 0.38,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 11,
+      "share": 0.11,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 4,
+      "share": 0.04,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 1,
+      "share": 0.01,
+      "is_full_sample_partition": false
+    }
+  ],
+  "90%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 46,
+      "share": 0.46,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 21,
+      "share": 0.21,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 20,
+      "share": 0.2,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 6,
+      "share": 0.06,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 5,
+      "share": 0.05,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 2,
+      "share": 0.02,
+      "is_full_sample_partition": false
+    }
+  ],
+  "95%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 83,
+      "share": 0.83,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 9,
+      "share": 0.09,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 5,
+      "share": 0.05,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 2,
+      "share": 0.02,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 1,
+      "share": 0.01,
+      "is_full_sample_partition": false
+    }
+  ],
+  "97%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 59,
+      "share": 0.59,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 28,
+      "share": 0.28,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 6,
+      "share": 0.06,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 3,
+      "share": 0.03,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 2,
+      "share": 0.02,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 2,
+      "share": 0.02,
+      "is_full_sample_partition": false
+    }
+  ],
+  "98%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 59,
+      "share": 0.59,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 34,
+      "share": 0.34,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 3,
+      "share": 0.03,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 2,
+      "share": 0.02,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}",
+      "count": 1,
+      "share": 0.01,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(1), np.int64(0), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 1,
+      "share": 0.01,
+      "is_full_sample_partition": false
+    }
+  ],
+  "99%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 48,
+      "share": 0.48,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 38,
+      "share": 0.38,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 10,
+      "share": 0.1,
+      "is_full_sample_partition": true
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 3,
+      "share": 0.03,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 1,
+      "share": 0.01,
+      "is_full_sample_partition": false
+    }
+  ],
+  "99.5%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 47,
+      "share": 0.47,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 26,
+      "share": 0.26,
+      "is_full_sample_partition": false
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 22,
+      "share": 0.22,
+      "is_full_sample_partition": true
+    },
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(0), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(0))}; {(np.int64(0), np.int64(1), np.int64(1)),(np.int64(1), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(1))}",
+      "count": 5,
+      "share": 0.05,
+      "is_full_sample_partition": false
+    }
+  ],
+  "100%": [
+    {
+      "partition": "{(np.int64(0), np.int64(0), np.int64(0)),(np.int64(1), np.int64(0), np.int64(0))}; {(np.int64(0), np.int64(0), np.int64(1)),(np.int64(1), np.int64(0), np.int64(1))}; {(np.int64(0), np.int64(1), np.int64(0)),(np.int64(0), np.int64(1), np.int64(1))}; {(np.int64(1), np.int64(1), np.int64(0)),(np.int64(1), np.int64(1), np.int64(1))}",
+      "count": 1,
+      "share": 1.0,
+      "is_full_sample_partition": true
+    }
+  ]
+}

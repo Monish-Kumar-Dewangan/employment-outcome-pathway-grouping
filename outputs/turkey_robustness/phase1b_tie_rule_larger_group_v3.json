@@ -1,0 +1,9 @@
+{
+  "rule_description": "Assign tied sequence to the cluster with larger sample size",
+  "ari_at_100pct": 0.6101265067138635,
+  "ari_at_80pct_mean": 0.4347863773534455,
+  "ari_at_80pct_sd": 0.16947486233807432,
+  "ari_at_80pct_min": 0.2852092502010669,
+  "ari_at_80pct_max": 0.7855822137163495,
+  "finding": "Because Cluster 0 (size 623) is larger than Cluster 2 (size 590), assigning tied sequence (0,1,0) to the larger group still places it into Cluster 0, producing identical ARI of 0.6101 at 100%."
+}

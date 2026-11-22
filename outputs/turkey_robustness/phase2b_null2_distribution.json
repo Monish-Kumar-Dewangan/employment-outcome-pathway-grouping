@@ -1,0 +1,26 @@
+{
+  "n_simulations": 999,
+  "point3_marginal_rate": 0.43790426908150065,
+  "selected_k_counts": {
+    "4": 604,
+    "2": 345,
+    "3": 50
+  },
+  "selected_k_shares": {
+    "4": 0.6046046046046046,
+    "2": 0.34534534534534533,
+    "3": 0.05005005005005005
+  },
+  "null_silhouette_mean": 0.6786641762525929,
+  "null_silhouette_sd": 0.08358115272513378,
+  "null_silhouette_min": 0.45298795789399277,
+  "null_silhouette_p25": 0.6054233350591336,
+  "null_silhouette_median": 0.7194145611991911,
+  "null_silhouette_p75": 0.7317820100495669,
+  "null_silhouette_p95": 0.8507562240691429,
+  "null_silhouette_max": 0.8738034546585595,
+  "observed_silhouette": 0.7483,
+  "observed_percentile_in_null": 93.4934934934935,
+  "empirical_p_value": 0.06506506506506507,
+  "time_seconds": 212.66982626914978
+}

@@ -1,0 +1,6 @@
+outcome,category,description,eta2_8sequences,eta2_8seq_ci,eta2_4pathways,eta2_4path_ci,retained_share_of_eta2,retained_share_bootstrap_ci,rank_among_557_eligible,total_eligible_4groups,best_eligible_eta2
+course_completion_admin,Headline (independent),Administrative completion of training course,0.009591339232666344,"[0.0048, 0.0285]",0.006214761675368433,"[0.0017, 0.0201]",not estimable with useful precision,"[21.83%, 90.16%]",72,557,0.007093983696591984
+certificate_received_admin,Headline (independent),Administrative receipt of training certificate,0.008264784555467858,"[0.0042, 0.0269]",0.005367937363256064,"[0.0013, 0.0181]",not estimable with useful precision,"[18.64%, 90.16%]",94,557,0.006290367997993338
+admin_employjan12,Overlaps with sequence,Formal employment by Jan 2012,0.22590646897180092,"[0.1926, 0.2704]",0.19335103536416395,"[0.1598, 0.2331]",85.59%,"[76.81%, 91.35%]",137,557,0.22432779213883974
+admin_everemployed,Overlaps with sequence,Ever formal post-course,0.22799670355286336,"[0.1964, 0.2689]",0.20180398105558042,"[0.1670, 0.2417]",88.51%,"[80.86%, 93.59%]",163,557,0.2247971741837473
+admin_everlostjob,Overlaps with sequence,First formal job left by Nov 2013,0.10440177026251218,"[0.0806, 0.1373]",0.10151336675827531,"[0.0756, 0.1314]",97.23%,"[88.55%, 99.05%]",13,557,0.10219685036557347

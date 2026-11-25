@@ -1,7 +1,7 @@
 {
-  "input": "data\\raw\\TurkeyPublicUseData.dta",
+  "input": "data/raw/TurkeyPublicUseData.dta",
   "input_sha256": "1bb32513435d605f48c90dca4264b678b082814dc7ad2106ecb4a144b84e96fc",
-  "pipeline_sha256": "02cedbca49e8a75ac68151d39f7ebb748880d43bcaa81a7e32544db5946a465e",
+  "pipeline_sha256": "f090a00f8ebd23d2335c2a91aa199dd39cd8a68d4336281a66508be203f38bb3",
   "n_rows": 5902,
   "n_columns": 1535,
   "data_label": "",

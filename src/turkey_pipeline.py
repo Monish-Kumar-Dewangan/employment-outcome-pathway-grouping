@@ -137,7 +137,7 @@ def load_and_preprocess(path: Path = INPUT) -> tuple[pd.DataFrame, dict[str, Any
     d["eligible_prebaseline_attendee"] = d.baseline_pre_training & d.actual_attendance_evidence.eq(1)
 
     meta = {
-        "input": str(path.relative_to(ROOT)), "input_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "input": path.relative_to(ROOT).as_posix(), "input_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
         "pipeline_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         "n_rows": int(len(raw)), "n_columns": int(raw.shape[1]), "data_label": reader.data_label,
         "stata_timestamp": reader.time_stamp, "variable_labels": {k: labels.get(k, "") for k in USED},

@@ -2,7 +2,7 @@
 
 **Historical Turkish vocational-training evaluation (2010–2013). This is not Indian or Maharashtra evidence.**
 
-Public-use file: `data\raw\TurkeyPublicUseData.dta` (5,902 rows; SHA-256 `1bb32513435d605f48c90dca4264b678b082814dc7ad2106ecb4a144b84e96fc`).
+Public-use file: `data/raw/TurkeyPublicUseData.dta` (5,902 rows; SHA-256 `1bb32513435d605f48c90dca4264b678b082814dc7ad2106ecb4a144b84e96fc`).
 
 ## Observation and cohort rules
 

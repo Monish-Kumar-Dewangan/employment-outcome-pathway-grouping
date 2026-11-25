@@ -66,5 +66,4 @@ phase3_pre_course_comparison.csv              SHA256: 7048b5488a9fcf00c4e28e4190
 phase3_retained_structure_v3.csv              SHA256: 546a4f3a755a38d48510e8d74b42a8dc4135fa7d8452a630a5827184cdea49ee
 phase3_retained_structure_v4.csv              SHA256: 3e0274b525c2db77ea2747c122e78677562a21f5dfa7e30ef541e80633cd1834
 phase3_wilson_intervals.csv                   SHA256: ec33381794ee3b64605f9d84dfab4c38a371ce540f9ba33defed80d4511b2e2e
-README_reproduce.txt                          SHA256: 39fafca52a55ce8ad3f3786ec77443d79217acf874e4f19f300b88616538df4f
 ROBUSTNESS_FINDINGS.txt                       SHA256: 197ba8ea7531252b53cf710110c7e12d602d52abe253af6567ad26cbd83cffcf

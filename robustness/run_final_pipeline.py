@@ -593,11 +593,11 @@ SECTION 6: WHAT WAS NOT DONE AND WHY
     # =========================================================================
     print("\n--- STEP 5: WRITING README_REPRODUCE.TXT ---")
 
-    # Collect hashes of all files in outputs/turkey_robustness/
+    # Collect hashes of all files in outputs/turkey_robustness/ (excluding self)
     output_files = sorted(list(OUT_DIR.glob("*")))
     hashes_list = []
     for p in output_files:
-        if p.is_file():
+        if p.is_file() and p.name != "README_reproduce.txt":
             hashes_list.append(f"{p.name:45s} SHA256: {sha256_file(p)}")
 
     hashes_block = "\n".join(hashes_list)

@@ -1,0 +1,799 @@
+{
+  "n_rows": {
+    "value": 5902,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "n_rows",
+    "description": "Total raw applicant rows"
+  },
+  "n_columns": {
+    "value": 1535,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "n_columns",
+    "description": "Total raw variables"
+  },
+  "raw_data_sha256": {
+    "value": "1bb32513435d605f48c90dca4264b678b082814dc7ad2106ecb4a144b84e96fc",
+    "source_file": "outputs/turkey/summary.json",
+    "key": "input_sha256",
+    "description": "SHA-256 of raw Turkey dataset"
+  },
+  "pipeline_sha256": {
+    "value": "f090a00f8ebd23d2335c2a91aa199dd39cd8a68d4336281a66508be203f38bb3",
+    "source_file": "outputs/turkey/summary.json",
+    "key": "pipeline_sha256",
+    "description": "SHA-256 of pipeline script"
+  },
+  "baseline_pre_training_n": {
+    "value": 3385,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "baseline_pre_training_n",
+    "description": "Baseline interviews dated before course start"
+  },
+  "baseline_employed_n": {
+    "value": 393,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "baseline_comparison.employed_n",
+    "description": "Employed at pre-course baseline"
+  },
+  "baseline_not_employed_n": {
+    "value": 2992,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "baseline_comparison.not_employed_n",
+    "description": "Not employed at pre-course baseline"
+  },
+  "attendee_baseline_cohort_n": {
+    "value": 1623,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "attendee_baseline_cohort_n",
+    "description": "Documented course attendees"
+  },
+  "attendee_with_verified_followup_n": {
+    "value": 1548,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "attendee_with_verified_followup_n",
+    "description": "Attendees with verified follow-up"
+  },
+  "attendee_followup_unknown_n": {
+    "value": 75,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "attendee_followup_unknown_n",
+    "description": "Attendees with unknown follow-up (attritors)"
+  },
+  "n_valid_post_training_trajectories": {
+    "value": 1546,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "n_valid_post_training_trajectories",
+    "description": "Attendees with complete 3-point sequence"
+  },
+  "selected_k": {
+    "value": 4,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "selected_k",
+    "description": "Selected cluster count under 5% size floor"
+  },
+  "silhouette_hamming_k4": {
+    "value": 0.7483,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "silhouette_hamming",
+    "description": "Silhouette of selected k=4 solution"
+  },
+  "silhouette_hamming_k4_raw": {
+    "value": 0.7482926611747323,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "silhouette_hamming",
+    "description": "Exact float silhouette of k=4"
+  },
+  "silhouette_k2": {
+    "value": 0.6402,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=2.silhouette_hamming",
+    "description": "Silhouette at k=2"
+  },
+  "min_cluster_n_k2": {
+    "value": 678,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=2.min_cluster_n",
+    "description": "Smallest cluster size at k=2"
+  },
+  "min_cluster_share_k2": {
+    "value": 43.86,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=2.min_cluster_share",
+    "description": "Smallest cluster percentage at k=2"
+  },
+  "silhouette_k3": {
+    "value": 0.6358,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=3.silhouette_hamming",
+    "description": "Silhouette at k=3"
+  },
+  "min_cluster_n_k3": {
+    "value": 88,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=3.min_cluster_n",
+    "description": "Smallest cluster size at k=3"
+  },
+  "min_cluster_share_k3": {
+    "value": 5.69,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=3.min_cluster_share",
+    "description": "Smallest cluster percentage at k=3"
+  },
+  "silhouette_k4": {
+    "value": 0.7483,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=4.silhouette_hamming",
+    "description": "Silhouette at k=4"
+  },
+  "min_cluster_n_k4": {
+    "value": 88,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=4.min_cluster_n",
+    "description": "Smallest cluster size at k=4"
+  },
+  "min_cluster_share_k4": {
+    "value": 5.69,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=4.min_cluster_share",
+    "description": "Smallest cluster percentage at k=4"
+  },
+  "silhouette_k5": {
+    "value": 0.7691,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=5.silhouette_hamming",
+    "description": "Silhouette at k=5"
+  },
+  "min_cluster_n_k5": {
+    "value": 44,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=5.min_cluster_n",
+    "description": "Smallest cluster size at k=5"
+  },
+  "min_cluster_share_k5": {
+    "value": 2.85,
+    "source_file": "outputs/turkey/cluster_method_evaluation.csv",
+    "key": "k=5.min_cluster_share",
+    "description": "Smallest cluster percentage at k=5"
+  },
+  "pathway_1_size": {
+    "value": 623,
+    "source_file": "outputs/turkey/cluster_prevalence.csv",
+    "key": "cluster_1.n",
+    "description": "Size of Pathway 1"
+  },
+  "pathway_1_share": {
+    "value": 40.3,
+    "source_file": "outputs/turkey/cluster_prevalence.csv",
+    "key": "cluster_1.share",
+    "description": "Share percentage of Pathway 1"
+  },
+  "pathway_2_size": {
+    "value": 245,
+    "source_file": "outputs/turkey/cluster_prevalence.csv",
+    "key": "cluster_2.n",
+    "description": "Size of Pathway 2"
+  },
+  "pathway_2_share": {
+    "value": 15.85,
+    "source_file": "outputs/turkey/cluster_prevalence.csv",
+    "key": "cluster_2.share",
+    "description": "Share percentage of Pathway 2"
+  },
+  "pathway_3_size": {
+    "value": 590,
+    "source_file": "outputs/turkey/cluster_prevalence.csv",
+    "key": "cluster_3.n",
+    "description": "Size of Pathway 3"
+  },
+  "pathway_3_share": {
+    "value": 38.16,
+    "source_file": "outputs/turkey/cluster_prevalence.csv",
+    "key": "cluster_3.share",
+    "description": "Share percentage of Pathway 3"
+  },
+  "pathway_4_size": {
+    "value": 88,
+    "source_file": "outputs/turkey/cluster_prevalence.csv",
+    "key": "cluster_4.n",
+    "description": "Size of Pathway 4"
+  },
+  "pathway_4_share": {
+    "value": 5.69,
+    "source_file": "outputs/turkey/cluster_prevalence.csv",
+    "key": "cluster_4.share",
+    "description": "Share percentage of Pathway 4"
+  },
+  "pathway_sizes": {
+    "value": [
+      623,
+      245,
+      590,
+      88
+    ],
+    "source_file": "outputs/turkey/cluster_prevalence.csv",
+    "key": "n",
+    "description": "Pathway cluster sizes [623, 245, 590, 88]"
+  },
+  "legacy_nearest_medoid_ari": {
+    "value": 0.6198,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "cluster_stability.ari_mean",
+    "description": "Legacy nearest-medoid projection mean ARI (0.6198 at 80% subsampling; reassigns equidistant seq (0,1,0) at 100%)"
+  },
+  "legacy_nearest_medoid_ari_sd": {
+    "value": 0.0804,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "cluster_stability.ari_sd",
+    "description": "Legacy ARI standard deviation"
+  },
+  "legacy_nearest_medoid_ari_min": {
+    "value": 0.5326,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "cluster_stability.ari_min",
+    "description": "Legacy ARI minimum"
+  },
+  "followup_work_bounds_lower": {
+    "value": 41.84,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "followup_work_extreme_bounds.lower",
+    "description": "Manski worst-case lower bound on any-work rate (%)"
+  },
+  "followup_work_bounds_upper": {
+    "value": 46.46,
+    "source_file": "outputs/turkey/summary.json",
+    "key": "followup_work_extreme_bounds.upper",
+    "description": "Manski worst-case upper bound on any-work rate (%)"
+  },
+  "seq_0_0_0_count": {
+    "value": 579,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->0->0.count",
+    "description": "Count of sequence 0->0->0"
+  },
+  "seq_0_0_0_share": {
+    "value": 37.45,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->0->0.share",
+    "description": "Share (%) of sequence 0->0->0"
+  },
+  "seq_0_0_0_ci_lower": {
+    "value": 35.07,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->0->0.ci_lower",
+    "description": "Wilson 95% CI lower (%) of sequence 0->0->0"
+  },
+  "seq_0_0_0_ci_upper": {
+    "value": 39.89,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->0->0.ci_upper",
+    "description": "Wilson 95% CI upper (%) of sequence 0->0->0"
+  },
+  "seq_0_1_1_count": {
+    "value": 375,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->1->1.count",
+    "description": "Count of sequence 0->1->1"
+  },
+  "seq_0_1_1_share": {
+    "value": 24.26,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->1->1.share",
+    "description": "Share (%) of sequence 0->1->1"
+  },
+  "seq_0_1_1_ci_lower": {
+    "value": 22.19,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->1->1.ci_lower",
+    "description": "Wilson 95% CI lower (%) of sequence 0->1->1"
+  },
+  "seq_0_1_1_ci_upper": {
+    "value": 26.45,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->1->1.ci_upper",
+    "description": "Wilson 95% CI upper (%) of sequence 0->1->1"
+  },
+  "seq_0_1_0_count": {
+    "value": 215,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->1->0.count",
+    "description": "Count of sequence 0->1->0"
+  },
+  "seq_0_1_0_share": {
+    "value": 13.91,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->1->0.share",
+    "description": "Share (%) of sequence 0->1->0"
+  },
+  "seq_0_1_0_ci_lower": {
+    "value": 12.27,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->1->0.ci_lower",
+    "description": "Wilson 95% CI lower (%) of sequence 0->1->0"
+  },
+  "seq_0_1_0_ci_upper": {
+    "value": 15.72,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->1->0.ci_upper",
+    "description": "Wilson 95% CI upper (%) of sequence 0->1->0"
+  },
+  "seq_0_0_1_count": {
+    "value": 205,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->0->1.count",
+    "description": "Count of sequence 0->0->1"
+  },
+  "seq_0_0_1_share": {
+    "value": 13.26,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->0->1.share",
+    "description": "Share (%) of sequence 0->0->1"
+  },
+  "seq_0_0_1_ci_lower": {
+    "value": 11.66,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->0->1.ci_lower",
+    "description": "Wilson 95% CI lower (%) of sequence 0->0->1"
+  },
+  "seq_0_0_1_ci_upper": {
+    "value": 15.04,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "0->0->1.ci_upper",
+    "description": "Wilson 95% CI upper (%) of sequence 0->0->1"
+  },
+  "seq_1_1_1_count": {
+    "value": 57,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->1->1.count",
+    "description": "Count of sequence 1->1->1"
+  },
+  "seq_1_1_1_share": {
+    "value": 3.69,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->1->1.share",
+    "description": "Share (%) of sequence 1->1->1"
+  },
+  "seq_1_1_1_ci_lower": {
+    "value": 2.86,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->1->1.ci_lower",
+    "description": "Wilson 95% CI lower (%) of sequence 1->1->1"
+  },
+  "seq_1_1_1_ci_upper": {
+    "value": 4.75,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->1->1.ci_upper",
+    "description": "Wilson 95% CI upper (%) of sequence 1->1->1"
+  },
+  "seq_1_0_0_count": {
+    "value": 44,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->0->0.count",
+    "description": "Count of sequence 1->0->0"
+  },
+  "seq_1_0_0_share": {
+    "value": 2.85,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->0->0.share",
+    "description": "Share (%) of sequence 1->0->0"
+  },
+  "seq_1_0_0_ci_lower": {
+    "value": 2.13,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->0->0.ci_lower",
+    "description": "Wilson 95% CI lower (%) of sequence 1->0->0"
+  },
+  "seq_1_0_0_ci_upper": {
+    "value": 3.8,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->0->0.ci_upper",
+    "description": "Wilson 95% CI upper (%) of sequence 1->0->0"
+  },
+  "seq_1_0_1_count": {
+    "value": 40,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->0->1.count",
+    "description": "Count of sequence 1->0->1"
+  },
+  "seq_1_0_1_share": {
+    "value": 2.59,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->0->1.share",
+    "description": "Share (%) of sequence 1->0->1"
+  },
+  "seq_1_0_1_ci_lower": {
+    "value": 1.91,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->0->1.ci_lower",
+    "description": "Wilson 95% CI lower (%) of sequence 1->0->1"
+  },
+  "seq_1_0_1_ci_upper": {
+    "value": 3.5,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->0->1.ci_upper",
+    "description": "Wilson 95% CI upper (%) of sequence 1->0->1"
+  },
+  "seq_1_1_0_count": {
+    "value": 31,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->1->0.count",
+    "description": "Count of sequence 1->1->0"
+  },
+  "seq_1_1_0_share": {
+    "value": 2.01,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->1->0.share",
+    "description": "Share (%) of sequence 1->1->0"
+  },
+  "seq_1_1_0_ci_lower": {
+    "value": 1.42,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->1->0.ci_lower",
+    "description": "Wilson 95% CI lower (%) of sequence 1->1->0"
+  },
+  "seq_1_1_0_ci_upper": {
+    "value": 2.83,
+    "source_file": "outputs/turkey/valid_post_training_trajectories.csv",
+    "key": "1->1->0.ci_upper",
+    "description": "Wilson 95% CI upper (%) of sequence 1->1->0"
+  },
+  "pam_k4_silhouette": {
+    "value": 0.8583,
+    "source_file": "outputs/turkey_robustness/phase1a_second_method.csv",
+    "key": "PAM.k4.silhouette",
+    "description": "Silhouette of PAM at k=4 (0.8583)"
+  },
+  "pam_k4_ari_vs_original": {
+    "value": 0.7856,
+    "source_file": "outputs/turkey_robustness/phase1a_second_method.csv",
+    "key": "PAM.k4.ari_vs_original",
+    "description": "ARI of PAM k=4 vs average linkage (0.7856)"
+  },
+  "floor_2pct_selected_k": {
+    "value": 5,
+    "source_file": "outputs/turkey_robustness/phase1c_min_group_size.csv",
+    "key": "floor_2pct.selected_k",
+    "description": "Selected k under 2pct floor"
+  },
+  "floor_2pct_silhouette": {
+    "value": 0.7691,
+    "source_file": "outputs/turkey_robustness/phase1c_min_group_size.csv",
+    "key": "floor_2pct.silhouette",
+    "description": "Silhouette under 2pct floor"
+  },
+  "floor_5pct_selected_k": {
+    "value": 4,
+    "source_file": "outputs/turkey_robustness/phase1c_min_group_size.csv",
+    "key": "floor_5pct.selected_k",
+    "description": "Selected k under 5pct floor"
+  },
+  "floor_5pct_silhouette": {
+    "value": 0.7483,
+    "source_file": "outputs/turkey_robustness/phase1c_min_group_size.csv",
+    "key": "floor_5pct.silhouette",
+    "description": "Silhouette under 5pct floor"
+  },
+  "floor_10pct_selected_k": {
+    "value": 2,
+    "source_file": "outputs/turkey_robustness/phase1c_min_group_size.csv",
+    "key": "floor_10pct.selected_k",
+    "description": "Selected k under 10pct floor"
+  },
+  "floor_10pct_silhouette": {
+    "value": 0.6402,
+    "source_file": "outputs/turkey_robustness/phase1c_min_group_size.csv",
+    "key": "floor_10pct.silhouette",
+    "description": "Silhouette under 10pct floor"
+  },
+  "mean_dist_proj_ari_80pct": {
+    "value": 0.6412,
+    "source_file": "outputs/turkey_robustness/phase1b_mean_distance_projection_v4.csv",
+    "key": "80pct.mean_ari",
+    "description": "Mean-distance projection mean ARI at 80pct"
+  },
+  "mean_dist_proj_sd_80pct": {
+    "value": 0.1087,
+    "source_file": "outputs/turkey_robustness/phase1b_mean_distance_projection_v4.csv",
+    "key": "80pct.sd_ari",
+    "description": "Mean-distance projection SD at 80pct"
+  },
+  "mean_dist_proj_ari_90pct": {
+    "value": 0.4875,
+    "source_file": "outputs/turkey_robustness/phase1b_mean_distance_projection_v4.csv",
+    "key": "90pct.mean_ari",
+    "description": "Mean-distance projection mean ARI at 90pct"
+  },
+  "mean_dist_proj_sd_90pct": {
+    "value": 0.0925,
+    "source_file": "outputs/turkey_robustness/phase1b_mean_distance_projection_v4.csv",
+    "key": "90pct.sd_ari",
+    "description": "Mean-distance projection SD at 90pct"
+  },
+  "mean_dist_proj_ari_95pct": {
+    "value": 0.4658,
+    "source_file": "outputs/turkey_robustness/phase1b_mean_distance_projection_v4.csv",
+    "key": "95pct.mean_ari",
+    "description": "Mean-distance projection mean ARI at 95pct"
+  },
+  "mean_dist_proj_sd_95pct": {
+    "value": 0.0879,
+    "source_file": "outputs/turkey_robustness/phase1b_mean_distance_projection_v4.csv",
+    "key": "95pct.sd_ari",
+    "description": "Mean-distance projection SD at 95pct"
+  },
+  "direct_refit_mean_ari_60pct": {
+    "value": 0.731,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "60pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 60pct"
+  },
+  "direct_refit_exact_match_60pct": {
+    "value": 0.32,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "60pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 60pct"
+  },
+  "direct_refit_mean_ari_70pct": {
+    "value": 0.6172,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "70pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 70pct"
+  },
+  "direct_refit_exact_match_70pct": {
+    "value": 0.01,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "70pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 70pct"
+  },
+  "direct_refit_mean_ari_80pct": {
+    "value": 0.617,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "80pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 80pct"
+  },
+  "direct_refit_exact_match_80pct": {
+    "value": 0.0,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "80pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 80pct"
+  },
+  "direct_refit_mean_ari_90pct": {
+    "value": 0.4878,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "90pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 90pct"
+  },
+  "direct_refit_exact_match_90pct": {
+    "value": 0.0,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "90pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 90pct"
+  },
+  "direct_refit_mean_ari_95pct": {
+    "value": 0.4658,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "95pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 95pct"
+  },
+  "direct_refit_exact_match_95pct": {
+    "value": 0.0,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "95pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 95pct"
+  },
+  "direct_refit_mean_ari_97pct": {
+    "value": 0.5367,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "97pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 97pct"
+  },
+  "direct_refit_exact_match_97pct": {
+    "value": 0.0,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "97pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 97pct"
+  },
+  "direct_refit_mean_ari_98pct": {
+    "value": 0.6175,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "98pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 98pct"
+  },
+  "direct_refit_exact_match_98pct": {
+    "value": 0.0,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "98pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 98pct"
+  },
+  "direct_refit_mean_ari_99pct": {
+    "value": 0.6368,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "99pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 99pct"
+  },
+  "direct_refit_exact_match_99pct": {
+    "value": 0.1,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "99pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 99pct"
+  },
+  "direct_refit_mean_ari_99.5pct": {
+    "value": 0.7001,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "99.5pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 99.5pct"
+  },
+  "direct_refit_exact_match_99.5pct": {
+    "value": 0.22,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "99.5pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 99.5pct"
+  },
+  "direct_refit_mean_ari_100pct": {
+    "value": 1.0,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "100pct.mean_direct_ari",
+    "description": "Direct subsample refit mean ARI at 100pct"
+  },
+  "direct_refit_exact_match_100pct": {
+    "value": 1.0,
+    "source_file": "outputs/turkey_robustness/phase1b_stability_partitions_v3.csv",
+    "key": "100pct.exact_match_share",
+    "description": "Direct subsample exact partition match share at 100pct"
+  },
+  "total_4group_partitions": {
+    "value": 1701,
+    "source_file": "outputs/turkey_robustness/phase2a_exhaustive_summary.json",
+    "key": "total_4group_partitions",
+    "description": "Total theoretical 4-group partitions of 8 sequences"
+  },
+  "eligible_5pct_4group_partitions": {
+    "value": 557,
+    "source_file": "outputs/turkey_robustness/phase2a_exhaustive_summary.json",
+    "key": "eligible_under_5pct_floor",
+    "description": "Eligible 4-group partitions satisfying 5% floor"
+  },
+  "avg_linkage_rank_among_eligible": {
+    "value": 48,
+    "source_file": "outputs/turkey_robustness/phase2a_exhaustive_summary.json",
+    "key": "original_average_linkage_rank",
+    "description": "Rank of average linkage silhouette among 557 eligible partitions"
+  },
+  "best_eligible_partition_silhouette": {
+    "value": 0.8583,
+    "source_file": "outputs/turkey_robustness/phase2a_exhaustive_summary.json",
+    "key": "best_eligible_silhouette",
+    "description": "Highest silhouette among 557 eligible partitions (PAM)"
+  },
+  "silhouette_k8": {
+    "value": 1.0,
+    "source_file": "outputs/turkey_robustness/phase1_silhouette_k2_to_k8.csv",
+    "key": "k=8.silhouette",
+    "description": "Silhouette at k=8 (discrete vertex trivial partition)"
+  },
+  "null1_independent_bernoulli_mean": {
+    "value": 0.6499,
+    "source_file": "outputs/turkey_robustness/phase2b_null_distribution.json",
+    "key": "null_silhouette_mean",
+    "description": "Null 1 mean silhouette"
+  },
+  "null1_independent_bernoulli_sd": {
+    "value": 0.0741,
+    "source_file": "outputs/turkey_robustness/phase2b_null_distribution.json",
+    "key": "null_silhouette_sd",
+    "description": "Null 1 SD silhouette"
+  },
+  "null1_pseudo_p_value": {
+    "value": 0.037,
+    "source_file": "outputs/turkey_robustness/phase2b_null_distribution.json",
+    "key": "empirical_p_value",
+    "description": "Null 1 empirical pseudo p-value"
+  },
+  "null2_joint_pairs_mean": {
+    "value": 0.6787,
+    "source_file": "outputs/turkey_robustness/phase2b_null2_distribution.json",
+    "key": "null_silhouette_mean",
+    "description": "Null 2 (joint pairs) mean silhouette"
+  },
+  "null2_joint_pairs_sd": {
+    "value": 0.0836,
+    "source_file": "outputs/turkey_robustness/phase2b_null2_distribution.json",
+    "key": "null_silhouette_sd",
+    "description": "Null 2 (joint pairs) SD silhouette"
+  },
+  "null2_pseudo_p_value": {
+    "value": 0.0651,
+    "source_file": "outputs/turkey_robustness/phase2b_null2_distribution.json",
+    "key": "empirical_p_value",
+    "description": "Null 2 empirical pseudo p-value"
+  },
+  "eta2_4pathways_course_completion_admin": {
+    "value": 0.0062,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "course_completion_admin.eta2_4pathways",
+    "description": "Eta-squared of 4 pathways on course_completion_admin"
+  },
+  "eta2_8sequences_course_completion_admin": {
+    "value": 0.0096,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "course_completion_admin.eta2_8sequences",
+    "description": "Eta-squared of 8 sequences on course_completion_admin"
+  },
+  "rank_eligible_course_completion_admin": {
+    "value": 72,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "course_completion_admin.rank",
+    "description": "Rank of 4 pathways among 557 eligible on course_completion_admin"
+  },
+  "eta2_4pathways_certificate_received_admin": {
+    "value": 0.0054,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "certificate_received_admin.eta2_4pathways",
+    "description": "Eta-squared of 4 pathways on certificate_received_admin"
+  },
+  "eta2_8sequences_certificate_received_admin": {
+    "value": 0.0083,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "certificate_received_admin.eta2_8sequences",
+    "description": "Eta-squared of 8 sequences on certificate_received_admin"
+  },
+  "rank_eligible_certificate_received_admin": {
+    "value": 94,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "certificate_received_admin.rank",
+    "description": "Rank of 4 pathways among 557 eligible on certificate_received_admin"
+  },
+  "eta2_4pathways_admin_employjan12": {
+    "value": 0.1934,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "admin_employjan12.eta2_4pathways",
+    "description": "Eta-squared of 4 pathways on admin_employjan12"
+  },
+  "eta2_8sequences_admin_employjan12": {
+    "value": 0.2259,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "admin_employjan12.eta2_8sequences",
+    "description": "Eta-squared of 8 sequences on admin_employjan12"
+  },
+  "rank_eligible_admin_employjan12": {
+    "value": 137,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "admin_employjan12.rank",
+    "description": "Rank of 4 pathways among 557 eligible on admin_employjan12"
+  },
+  "eta2_4pathways_admin_everemployed": {
+    "value": 0.2018,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "admin_everemployed.eta2_4pathways",
+    "description": "Eta-squared of 4 pathways on admin_everemployed"
+  },
+  "eta2_8sequences_admin_everemployed": {
+    "value": 0.228,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "admin_everemployed.eta2_8sequences",
+    "description": "Eta-squared of 8 sequences on admin_everemployed"
+  },
+  "rank_eligible_admin_everemployed": {
+    "value": 163,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "admin_everemployed.rank",
+    "description": "Rank of 4 pathways among 557 eligible on admin_everemployed"
+  },
+  "eta2_4pathways_admin_everlostjob": {
+    "value": 0.1015,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "admin_everlostjob.eta2_4pathways",
+    "description": "Eta-squared of 4 pathways on admin_everlostjob"
+  },
+  "eta2_8sequences_admin_everlostjob": {
+    "value": 0.1044,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "admin_everlostjob.eta2_8sequences",
+    "description": "Eta-squared of 8 sequences on admin_everlostjob"
+  },
+  "rank_eligible_admin_everlostjob": {
+    "value": 13,
+    "source_file": "outputs/turkey_robustness/phase3_retained_structure_v4.csv",
+    "key": "admin_everlostjob.rank",
+    "description": "Rank of 4 pathways among 557 eligible on admin_everlostjob"
+  }
+}
